@@ -1,17 +1,17 @@
 [
   {
-    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-    "url": "",
-    "score": 334
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "score": 438
   },
   {
-    "title": "Sudoku's Hidden Rule",
-    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-    "score": 314
+    "title": "Best Buy will officially sell physical media in stores again",
+    "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+    "score": 302
   },
   {
-    "title": "The state of Rust allocators in 2026: stabilised",
-    "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-    "score": 132
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "score": 217
   }
 ]
