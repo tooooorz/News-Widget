@@ -1,17 +1,17 @@
 [
   {
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "score": 423
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "score": 196
   },
   {
-    "title": "NSA advises immediate transition to post-quantum cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "score": 1575
+    "title": "Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 207
   },
   {
-    "title": "What to Make of the NSA Advisory",
-    "url": "https://words.filippo.io/nsa-advisory/",
-    "score": 524
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "score": 243
   }
 ]
