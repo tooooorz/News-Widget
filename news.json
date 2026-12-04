@@ -1,17 +1,17 @@
 [
   {
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "score": 196
+    "title": "Why Aren't We Working Less?",
+    "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+    "score": 90
   },
   {
-    "title": "Qwen4-35B-A3B",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "score": 207
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "score": 208
   },
   {
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "score": 243
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "score": 136
   }
 ]
