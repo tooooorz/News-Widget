@@ -1,17 +1,17 @@
 [
   {
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "url": "https://echo.ls/dots-cwc/",
-    "score": 366
+    "title": "Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "score": 505
   },
   {
-    "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "score": 129
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "score": 61
   },
   {
-    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-    "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-    "score": 22
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "score": 458
   }
 ]
