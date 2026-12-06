@@ -1,17 +1,17 @@
 [
   {
+    "title": "Owls in Towels",
+    "url": "https://owlsintowels.org/",
+    "score": 354
+  },
+  {
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "score": 665
+    "score": 996
   },
   {
-    "title": "RSS Still Works",
-    "url": "https://toolbox.rss.here.now/",
-    "score": 43
-  },
-  {
-    "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "score": 25
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "score": 184
   }
 ]
