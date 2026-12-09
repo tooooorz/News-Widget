@@ -1,17 +1,17 @@
 [
   {
-    "title": "Nano Banana 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "score": 881
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "score": 139
   },
   {
-    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "score": 233
+    "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "score": 362
   },
   {
-    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "score": 701
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "score": 136
   }
 ]
