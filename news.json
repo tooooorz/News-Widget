@@ -1,17 +1,17 @@
 [
   {
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "score": 300
+  },
+  {
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "score": 160
+  },
+  {
     "title": "Mistral 5 Nano and Flash",
     "url": "https://mistral.ai/news/mistral-5/",
-    "score": 849
-  },
-  {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "score": 232
-  },
-  {
-    "title": "Bill C-22's passage is a generational mistake",
-    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "score": 1200
+    "score": 1328
   }
 ]
