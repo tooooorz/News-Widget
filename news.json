@@ -1,17 +1,17 @@
 [
   {
-    "title": "The Hacker News community in your city",
-    "url": "https://meet.hn",
-    "score": 300
+    "title": "Long Live Anna's Archive",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "score": 301
   },
   {
-    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "score": 160
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "score": 69
   },
   {
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "score": 1328
+    "title": "Using Apple's foundation models in Wolfram Language sessions",
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "score": 30
   }
 ]
