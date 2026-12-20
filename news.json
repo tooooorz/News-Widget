@@ -1,17 +1,17 @@
 [
   {
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "score": 485
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "score": 43
+  },
+  {
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "score": 64
   },
   {
     "title": "Show HN: A web browser for going down rabbit holes",
     "url": "",
-    "score": 167
-  },
-  {
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "score": 306
+    "score": 325
   }
 ]
