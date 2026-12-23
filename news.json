@@ -1,17 +1,17 @@
 [
   {
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "score": 86
+  },
+  {
     "title": "Starship Caught",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "score": 932
+    "score": 1470
   },
   {
-    "title": "Tell HN: Upvote interesting stories on /newest",
-    "url": "",
-    "score": 408
-  },
-  {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "score": 1268
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "score": 176
   }
 ]
