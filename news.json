@@ -1,17 +1,17 @@
 [
   {
-    "title": "Moonshot Kimi 3.2 Flash",
-    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "score": 86
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 251
   },
   {
-    "title": "Starship Caught",
-    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "score": 1470
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "score": 118
   },
   {
-    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-    "score": 176
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "score": 232
   }
 ]
