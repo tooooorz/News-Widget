@@ -1,17 +1,17 @@
 [
   {
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "score": 68
+  },
+  {
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "score": 357
+  },
+  {
     "title": "Shellvetica",
     "url": "https://eieio.games/shellvetica/",
-    "score": 251
-  },
-  {
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "score": 118
-  },
-  {
-    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "score": 232
+    "score": 914
   }
 ]
