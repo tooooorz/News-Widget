@@ -1,17 +1,17 @@
 [
   {
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "score": 174
-  },
-  {
     "title": "Pulling Up the Ladder, Locking Down the Future",
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "score": 272
+    "score": 910
   },
   {
-    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "score": 236
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "score": 429
+  },
+  {
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "score": 102
   }
 ]
