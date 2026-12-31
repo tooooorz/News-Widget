@@ -1,17 +1,17 @@
 [
   {
-    "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "score": 76
+  },
+  {
+    "title": "Cryptographic Algorithm Transitions",
     "url": "https://csrc.nist.gov/projects/crypto-transitions",
-    "score": 257
+    "score": 589
   },
   {
     "title": "Ladybird is now available for Windows",
     "url": "https://ladybird.org/posts/windows-alpha/",
-    "score": 904
-  },
-  {
-    "title": "How LLMs work, an intuitive and visual guide",
-    "url": "https://www.jonathanlhuang.com/llms/",
-    "score": 727
+    "score": 1146
   }
 ]
