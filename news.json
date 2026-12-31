@@ -1,17 +1,17 @@
 [
   {
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "score": 30
+  },
+  {
     "title": "Claude Sift Beacon Evidence",
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "score": 76
+    "score": 1269
   },
   {
-    "title": "Cryptographic Algorithm Transitions",
-    "url": "https://csrc.nist.gov/projects/crypto-transitions",
-    "score": 589
-  },
-  {
-    "title": "Ladybird is now available for Windows",
-    "url": "https://ladybird.org/posts/windows-alpha/",
-    "score": 1146
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "score": 977
   }
 ]
