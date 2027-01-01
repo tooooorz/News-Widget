@@ -1,17 +1,17 @@
 [
   {
-    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-    "score": 30
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "score": 568
+  },
+  {
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "score": 145
   },
   {
     "title": "Claude Sift Beacon Evidence",
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "score": 1269
-  },
-  {
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "score": 977
+    "score": 651
   }
 ]
