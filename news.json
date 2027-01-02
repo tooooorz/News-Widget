@@ -1,17 +1,17 @@
 [
   {
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "",
+    "score": 260
+  },
+  {
     "title": "TRELLIS.3",
     "url": "https://microsoft.github.io/TRELLIS.3/",
-    "score": 246
+    "score": 678
   },
   {
-    "title": "OoOpsie: A new project from Matt Godbolt",
-    "url": "https://ooopsie.dev/#program=sum-array",
-    "score": 59
-  },
-  {
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "score": 654
+    "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "score": 165
   }
 ]
